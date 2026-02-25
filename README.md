@@ -1,1 +1,0 @@
-# artt_demo
